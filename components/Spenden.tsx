@@ -119,7 +119,7 @@ export function Spenden({ texts }: { texts?: PageTexts }) {
                 {t(
                   texts,
                   "sach_body",
-                  "Sachspenden helfen uns dort, wo sie gerade wirklich gebraucht werden. Bitte stimmen Sie deshalb vorab kurz per E-Mail mit uns ab, was aktuell benötigt wird. Eine allgemeine Kleiderkammer betreiben wir nicht.",
+                  "Sachspenden helfen uns dort, wo sie gerade wirklich gebraucht werden. Bitte stimm dich deshalb vorab kurz per E-Mail mit uns ab, was aktuell benötigt wird. Eine allgemeine Kleiderkammer betreiben wir nicht.",
                 )}
               </p>
               <Link href="/bedarf" className="btn-secondary mt-8 w-full sm:w-fit">

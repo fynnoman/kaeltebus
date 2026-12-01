@@ -4,6 +4,7 @@ import { Source_Sans_3, Merriweather } from "next/font/google";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { FontSizeControl } from "@/components/FontSizeControl";
 import { JsonLd } from "@/components/JsonLd";
 import { ngoSchema, websiteSchema, placeSchema } from "@/lib/schema";
 import { SITE } from "@/lib/data";
@@ -107,6 +108,7 @@ export default async function RootLayout({
         <Nav texts={sharedTexts} />
         {children}
         <Footer texts={sharedTexts} />
+        <FontSizeControl />
       </body>
     </html>
   );

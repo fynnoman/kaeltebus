@@ -42,11 +42,11 @@ export default async function Page() {
       />
       <PageHeader
         kicker={t(texts, "header_kicker", "Kontakt")}
-        title={t(texts, "header_title", "Schreiben Sie uns.")}
+        title={t(texts, "header_title", "Schreib uns.")}
         lead={t(
           texts,
           "header_lead",
-          "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichen Sie uns am schnellsten per E-Mail.",
+          "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichst du uns am schnellsten per E-Mail.",
         )}
         crumbs={[{ label: "Start", href: "/" }, { label: "Kontakt" }]}
       />

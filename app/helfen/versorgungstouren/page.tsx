@@ -67,7 +67,7 @@ export default async function Page() {
       ),
     },
     {
-      title: t(texts, "bullet3_title", "Was Sie mitbringen sollten"),
+      title: t(texts, "bullet3_title", "Was du mitbringen solltest"),
       body: t(
         texts,
         "bullet3_body",
@@ -79,7 +79,7 @@ export default async function Page() {
       body: t(
         texts,
         "bullet4_body",
-        "Wir lernen uns kurz kennen, besprechen den Ablauf und starten erst, wenn Sie sich sicher fühlen. Erfahrene Helferinnen und Helfer begleiten Sie am Anfang.",
+        "Wir lernen uns kurz kennen, besprechen den Ablauf und starten erst, wenn du dich sicher fühlst. Erfahrene Helferinnen und Helfer begleiten dich am Anfang.",
       ),
     },
   ];
@@ -206,7 +206,7 @@ export default async function Page() {
                   {t(
                     texts,
                     "merkblatt_empty",
-                    "Das Merkblatt steht in Kürze zum Download bereit. Bei Fragen melden Sie sich gern per E-Mail.",
+                    "Das Merkblatt steht in Kürze zum Download bereit. Bei Fragen meld dich gern per E-Mail.",
                   )}
                 </div>
               ) : (

@@ -15,7 +15,7 @@ export function Kontakt({ texts }: { texts?: PageTexts }) {
             </Reveal>
             <Reveal variant="up" delay={100} duration={800}>
               <h2 className="h-serif mt-3 text-[28px] font-bold leading-[1.1] tracking-tight text-ink sm:text-[34px] md:text-[44px]">
-                {t(texts, "intro_title", "Schreiben Sie uns.")}
+                {t(texts, "intro_title", "Schreib uns.")}
               </h2>
             </Reveal>
             <Reveal variant="up" delay={220} duration={800}>
@@ -23,7 +23,7 @@ export function Kontakt({ texts }: { texts?: PageTexts }) {
                 {t(
                   texts,
                   "intro_body",
-                  "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichen Sie uns am schnellsten per E-Mail.",
+                  "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichst du uns am schnellsten per E-Mail.",
                 )}
               </p>
             </Reveal>
@@ -44,7 +44,7 @@ export function Kontakt({ texts }: { texts?: PageTexts }) {
                   {t(
                     texts,
                     "mail_lead",
-                    "Jedes Thema hat ein eigenes Postfach. So landet Ihre Nachricht schneller bei der richtigen Person.",
+                    "Jedes Thema hat ein eigenes Postfach. So landet deine Nachricht schneller bei der richtigen Person.",
                   )}
                 </p>
                 <ul className="mt-5 divide-y divide-line border-t border-line sm:mt-6">

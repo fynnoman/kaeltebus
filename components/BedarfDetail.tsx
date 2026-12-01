@@ -43,7 +43,7 @@ export function BedarfDetail({ texts }: { texts?: PageTexts }) {
       body: t(
         texts,
         "ablauf1_body",
-        "Eine Zeile reicht: was Sie mitbringen möchten und in welcher Menge. So wissen wir, ob es aktuell in den Betrieb passt.",
+        "Eine Zeile reicht: was du mitbringen möchtest und in welcher Menge. So wissen wir, ob es aktuell in den Betrieb passt.",
       ),
     },
     {
@@ -179,7 +179,7 @@ export function BedarfDetail({ texts }: { texts?: PageTexts }) {
                   {t(
                     texts,
                     "ablauf_infobox",
-                    "Sie sind unsicher, ob Ihre Sache passt? Kurze Anfrage per E-Mail an",
+                    "Du bist unsicher, ob deine Sache passt? Kurze Anfrage per E-Mail an",
                   )}
                 </strong>{" "}
                 <a

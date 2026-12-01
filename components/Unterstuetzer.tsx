@@ -45,7 +45,7 @@ export function Unterstuetzer({ texts }: { texts?: PageTexts }) {
             </Reveal>
             <Reveal variant="up" delay={100} duration={800}>
               <h2 className="h-serif mt-3 text-[28px] font-bold leading-[1.1] tracking-tight text-ink sm:text-[34px] md:text-[44px]">
-                {t(texts, "unterstuetzer_title", "Ohne Sie kein Kältebus.")}
+                {t(texts, "unterstuetzer_title", "Ohne dich kein Kältebus.")}
               </h2>
             </Reveal>
           </div>
@@ -102,7 +102,7 @@ export function Unterstuetzer({ texts }: { texts?: PageTexts }) {
               {t(
                 texts,
                 "unterstuetzer_cta",
-                "Sie oder Ihr Unternehmen möchten helfen? Melden Sie sich per E-Mail an",
+                "Du oder dein Unternehmen möchten helfen? Meld dich per E-Mail an",
               )}
             </strong>{" "}
             <a

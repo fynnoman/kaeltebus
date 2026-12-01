@@ -189,7 +189,7 @@ export function SpendenDetail({ texts }: { texts?: PageTexts }) {
                 {t(
                   texts,
                   "faq_infobox",
-                  "Noch eine Frage offen? Für Geldspenden, Spendenquittungen und steuerliche Rückfragen schreiben Sie an",
+                  "Noch eine Frage offen? Für Geldspenden, Spendenquittungen und steuerliche Rückfragen schreib an",
                 )}
               </strong>{" "}
               <a

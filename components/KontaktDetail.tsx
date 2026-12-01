@@ -123,7 +123,7 @@ export function KontaktDetail({ texts }: { texts?: PageTexts }) {
                 {t(
                   texts,
                   "kanal_lead",
-                  "Damit Ihre Anfrage möglichst schnell bei der richtigen Person landet, hier die üblichen Wege im Überblick.",
+                  "Damit deine Anfrage möglichst schnell bei der richtigen Person landet, hier die üblichen Wege im Überblick.",
                 )}
               </p>
             </Reveal>
@@ -190,7 +190,7 @@ export function KontaktDetail({ texts }: { texts?: PageTexts }) {
         <div className="container-x">
           <div className="max-w-2xl">
             <Reveal variant="up" duration={700}>
-              <div className="kicker-line">{t(texts, "orte_kicker", "So finden Sie uns")}</div>
+              <div className="kicker-line">{t(texts, "orte_kicker", "So findest du uns")}</div>
             </Reveal>
             <Reveal variant="up" delay={100} duration={800}>
               <h2 className="h-serif mt-4 text-[28px] font-bold leading-[1.1] tracking-tight text-ink sm:text-[34px] md:text-[42px]">

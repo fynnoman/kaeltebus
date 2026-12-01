@@ -48,13 +48,13 @@ export const PAGE_DEFS: PageDef[] = [
       s("hero_fact2_kicker", "Hero · Fakt 2 Kicker", "Rechtsform"),
       s("hero_fact2_body", "Hero · Fakt 2 Text", "Gemeinnütziger Verein\nVR 5477, Amtsgericht Saarbrücken"),
 
-      s("notfall_eyebrow", "Notfall · Kicker", "Wenn Sie jemanden in der Kälte sehen"),
+      s("notfall_eyebrow", "Notfall · Kicker", "Wenn du jemanden in der Kälte siehst"),
       s("notfall_title_line1", "Notfall · Titelzeile 1", "Erst ansprechen."),
       s("notfall_title_line2", "Notfall · Titelzeile 2 (kursiv)", "Im Zweifel 112 anrufen."),
       l(
         "notfall_body",
         "Notfall · Fließtext",
-        "Vor allem in extrem kalten Nächten. Fragen Sie, ob Hilfe gewünscht ist. Bei Bewusstlosigkeit, Unterkühlung oder wenn eine Person nicht mehr ansprechbar ist, sofort den Rettungsdienst rufen."
+        "Vor allem in extrem kalten Nächten. Frag, ob Hilfe gewünscht ist. Bei Bewusstlosigkeit, Unterkühlung oder wenn eine Person nicht mehr ansprechbar ist, sofort den Rettungsdienst rufen."
       ),
       s("notfall_cta_call", "Notfall · Call-Button", "Notruf 112 anrufen"),
       s("notfall_cta_mail", "Notfall · Mail-Button", "Hinweis per E-Mail"),
@@ -101,7 +101,7 @@ export const PAGE_DEFS: PageDef[] = [
       ),
 
       s("unterstuetzer_kicker", "Unterstützer · Kicker", "Danke an unsere Unterstützer"),
-      s("unterstuetzer_title", "Unterstützer · Titel", "Ohne Sie kein Kältebus."),
+      s("unterstuetzer_title", "Unterstützer · Titel", "Ohne dich kein Kältebus."),
       l(
         "unterstuetzer_lead",
         "Unterstützer · Fließtext",
@@ -126,7 +126,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "unterstuetzer_cta",
         "Unterstützer · Infobox-Text (ohne E-Mail)",
-        "Sie oder Ihr Unternehmen möchten helfen? Melden Sie sich per E-Mail an"
+        "Du oder dein Unternehmen möchten helfen? Meld dich per E-Mail an"
       ),
 
       s("fakten_kicker", "Fakten · Kicker", "Auf einen Blick"),
@@ -299,7 +299,7 @@ export const PAGE_DEFS: PageDef[] = [
     description: "Spenden-Übersicht (Geld/Sache/Zeit), Wohin-Sektion, FAQ zur Spende.",
     fields: [
       s("header_kicker", "Header · Kicker", "Spenden"),
-      s("header_title", "Header · Titel", "Ihre Spende zählt."),
+      s("header_title", "Header · Titel", "Deine Spende zählt."),
       l(
         "header_lead",
         "Header · Lead",
@@ -329,7 +329,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "sach_body",
         "Sachspende · Text",
-        "Sachspenden helfen uns dort, wo sie gerade wirklich gebraucht werden. Bitte stimmen Sie deshalb vorab kurz per E-Mail mit uns ab, was aktuell benötigt wird. Eine allgemeine Kleiderkammer betreiben wir nicht."
+        "Sachspenden helfen uns dort, wo sie gerade wirklich gebraucht werden. Bitte stimm dich deshalb vorab kurz per E-Mail mit uns ab, was aktuell benötigt wird. Eine allgemeine Kleiderkammer betreiben wir nicht."
       ),
       s("sach_cta", "Sachspende · Button", "Aktuellen Bedarf ansehen"),
 
@@ -400,7 +400,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "faq_infobox",
         "FAQ · Infobox-Text (ohne E-Mail/Links)",
-        "Noch eine Frage offen? Für Geldspenden, Spendenquittungen und steuerliche Rückfragen schreiben Sie an"
+        "Noch eine Frage offen? Für Geldspenden, Spendenquittungen und steuerliche Rückfragen schreib an"
       ),
     ],
   },
@@ -480,7 +480,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "ablauf1_body",
         "Ablauf 1 · Text",
-        "Eine Zeile reicht: was Sie mitbringen möchten und in welcher Menge. So wissen wir, ob es aktuell in den Betrieb passt."
+        "Eine Zeile reicht: was du mitbringen möchtest und in welcher Menge. So wissen wir, ob es aktuell in den Betrieb passt."
       ),
       s("ablauf2_title", "Ablauf 2 · Titel", "Termin abstimmen."),
       l(
@@ -497,7 +497,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "ablauf_infobox",
         "Ablauf · Infobox-Text (ohne E-Mail)",
-        "Sie sind unsicher, ob Ihre Sache passt? Kurze Anfrage per E-Mail an"
+        "Du bist unsicher, ob deine Sache passt? Kurze Anfrage per E-Mail an"
       ),
       s("ablauf_cta", "Ablauf · Button", "Lieber Geld spenden"),
     ],
@@ -584,11 +584,11 @@ export const PAGE_DEFS: PageDef[] = [
         "Bei uns begegnen wir jedem Gast mit Respekt und auf Augenhöhe. Herkunft, Lebensgeschichte oder Aufenthaltsstatus spielen dabei keine Rolle. Entscheidend ist der Mensch, der vor uns steht."
       ),
       s("haltung3_kicker", "Haltung 3 · Kicker", "Engagement"),
-      s("haltung3_title", "Haltung 3 · Titel", "So viel Zeit, wie für Sie passt."),
+      s("haltung3_title", "Haltung 3 · Titel", "So viel Zeit, wie für dich passt."),
       l(
         "haltung3_body",
         "Haltung 3 · Text",
-        "Ob eine Schicht in der Küche, ein Abend am Kältebus oder Unterstützung beim Auf- und Abbau: Gemeinsam finden wir eine Aufgabe und einen Umfang, der zu Ihren Möglichkeiten passt."
+        "Ob eine Schicht in der Küche, ein Abend am Kältebus oder Unterstützung beim Auf- und Abbau: Gemeinsam finden wir eine Aufgabe und einen Umfang, der zu deinen Möglichkeiten passt."
       ),
 
       s("schritte_kicker", "Schritte · Kicker", "So kommt der Kontakt zustande"),
@@ -603,21 +603,21 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "schritte1_body",
         "Schritt 1 · Text",
-        "Eine kurze E-Mail an info@kaeltebus-saarbruecken.de genügt. Schreiben Sie uns, wobei Sie unterstützen möchten, wie viel Zeit Sie ungefähr mitbringen und ab wann Sie starten könnten."
+        "Eine kurze E-Mail an info@kaeltebus-saarbruecken.de genügt. Schreib uns, wobei du unterstützen möchtest, wie viel Zeit du ungefähr mitbringen kannst und ab wann du starten könntest."
       ),
       s("schritte2_kicker", "Schritt 2 · Kicker", "Kennenlernen"),
       s("schritte2_title", "Schritt 2 · Titel", "Erst einmal einen Eindruck bekommen."),
       l(
         "schritte2_body",
         "Schritt 2 · Text",
-        "Wir melden uns mit allen wichtigen Informationen. Wenn es passt, vereinbaren wir einen kurzen Termin vor Ort, bei dem Sie den Kältebus, das Team und die Abläufe kennenlernen können."
+        "Wir melden uns mit allen wichtigen Informationen. Wenn es passt, vereinbaren wir einen kurzen Termin vor Ort, bei dem du den Kältebus, das Team und die Abläufe kennenlernen kannst."
       ),
       s("schritte3_kicker", "Schritt 3 · Kicker", "Erster Einsatz"),
       s("schritte3_title", "Schritt 3 · Titel", "Gemeinsam den passenden Termin finden."),
       l(
         "schritte3_body",
         "Schritt 3 · Text",
-        "Anschließend stimmen wir gemeinsam ab, wann und wobei Sie unterstützen möchten. Dabei bleibt das Ehrenamt flexibel: Es gibt keinen festen Vertrag und keine langfristige Verpflichtung."
+        "Anschließend stimmen wir gemeinsam ab, wann und wobei du unterstützen möchtest. Dabei bleibt das Ehrenamt flexibel: Es gibt keinen festen Vertrag und keine langfristige Verpflichtung."
       ),
       s("schritte_cta_primary", "Schritte · Button primär", "Per E-Mail melden"),
       s("schritte_cta_secondary", "Schritte · Button sekundär", "Alle Kontaktwege"),
@@ -673,7 +673,7 @@ export const PAGE_DEFS: PageDef[] = [
         "Punkt 2 · Text",
         "Immer zu zweit oder zu dritt. Ruhig, respektvoll, ohne Druck. Niemand muss etwas annehmen."
       ),
-      s("bullet3_title", "Punkt 3 · Titel", "Was Sie mitbringen sollten"),
+      s("bullet3_title", "Punkt 3 · Titel", "Was du mitbringen solltest"),
       l(
         "bullet3_body",
         "Punkt 3 · Text",
@@ -683,7 +683,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "bullet4_body",
         "Punkt 4 · Text",
-        "Wir lernen uns kurz kennen, besprechen den Ablauf und starten erst, wenn Sie sich sicher fühlen. Erfahrene Helferinnen und Helfer begleiten Sie am Anfang."
+        "Wir lernen uns kurz kennen, besprechen den Ablauf und starten erst, wenn du dich sicher fühlst. Erfahrene Helferinnen und Helfer begleiten dich am Anfang."
       ),
 
       s("merkblatt_kicker", "Merkblatt · Kicker", "Merkblatt zur Tour"),
@@ -700,7 +700,7 @@ export const PAGE_DEFS: PageDef[] = [
       s(
         "merkblatt_empty",
         "Merkblatt · Hinweis wenn kein PDF hinterlegt",
-        "Das Merkblatt steht in Kürze zum Download bereit. Bei Fragen melden Sie sich gern per E-Mail."
+        "Das Merkblatt steht in Kürze zum Download bereit. Bei Fragen meld dich gern per E-Mail."
       ),
 
       s("cta_primary", "Call to Action · Primär", "Per E-Mail melden"),
@@ -714,25 +714,25 @@ export const PAGE_DEFS: PageDef[] = [
     description: "Kontakt-Übersicht, Kanäle, Adressen.",
     fields: [
       s("header_kicker", "Header · Kicker", "Kontakt"),
-      s("header_title", "Header · Titel", "Schreiben Sie uns."),
+      s("header_title", "Header · Titel", "Schreib uns."),
       l(
         "header_lead",
         "Header · Lead",
-        "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichen Sie uns am schnellsten per E-Mail."
+        "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichst du uns am schnellsten per E-Mail."
       ),
 
       s("intro_kicker", "Intro · Kicker", "Kontakt"),
-      s("intro_title", "Intro · Titel", "Schreiben Sie uns."),
+      s("intro_title", "Intro · Titel", "Schreib uns."),
       l(
         "intro_body",
         "Intro · Text",
-        "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichen Sie uns am schnellsten per E-Mail."
+        "Für Spenden, Ehrenamt, Presse oder allgemeine Fragen erreichst du uns am schnellsten per E-Mail."
       ),
       s("mail_kicker", "E-Mail-Karte · Kicker", "E-Mail-Adressen"),
       l(
         "mail_lead",
         "E-Mail-Karte · Lead",
-        "Jedes Thema hat ein eigenes Postfach. So landet Ihre Nachricht schneller bei der richtigen Person."
+        "Jedes Thema hat ein eigenes Postfach. So landet deine Nachricht schneller bei der richtigen Person."
       ),
       s("sitz_kicker", "Vereinssitz · Kicker", "Vereinssitz"),
       s("standort_kicker", "Standort · Kicker", "Standort"),
@@ -742,7 +742,7 @@ export const PAGE_DEFS: PageDef[] = [
       l(
         "kanal_lead",
         "Kanal · Fließtext",
-        "Damit Ihre Anfrage möglichst schnell bei der richtigen Person landet, hier die üblichen Wege im Überblick."
+        "Damit deine Anfrage möglichst schnell bei der richtigen Person landet, hier die üblichen Wege im Überblick."
       ),
 
       s("kanal1_kicker", "Kanal 1 · Kicker", "Alles rund um den Verein"),
@@ -796,7 +796,7 @@ export const PAGE_DEFS: PageDef[] = [
       ),
       s("kanal6_cta", "Kanal 6 · Link-Text", "112 wählen"),
 
-      s("orte_kicker", "Orte · Kicker", "So finden Sie uns"),
+      s("orte_kicker", "Orte · Kicker", "So findest du uns"),
       s("orte_title", "Orte · Titel", "Zwei Adressen, zwei Zwecke."),
       l(
         "orte_lead",

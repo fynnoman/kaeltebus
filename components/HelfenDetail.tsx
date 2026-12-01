@@ -27,11 +27,11 @@ export function HelfenDetail({ texts }: { texts?: PageTexts }) {
     },
     {
       kicker: t(texts, "haltung3_kicker", "Engagement"),
-      title: t(texts, "haltung3_title", "So viel Zeit, wie für Sie passt."),
+      title: t(texts, "haltung3_title", "So viel Zeit, wie für dich passt."),
       body: t(
         texts,
         "haltung3_body",
-        "Ob eine Schicht in der Küche, ein Abend am Kältebus oder Unterstützung beim Auf- und Abbau: Gemeinsam finden wir eine Aufgabe und einen Umfang, der zu Ihren Möglichkeiten passt.",
+        "Ob eine Schicht in der Küche, ein Abend am Kältebus oder Unterstützung beim Auf- und Abbau: Gemeinsam finden wir eine Aufgabe und einen Umfang, der zu deinen Möglichkeiten passt.",
       ),
     },
   ];
@@ -44,7 +44,7 @@ export function HelfenDetail({ texts }: { texts?: PageTexts }) {
       body: t(
         texts,
         "schritte1_body",
-        "Eine kurze E-Mail an info@kaeltebus-saarbruecken.de genügt. Schreiben Sie uns, wobei Sie unterstützen möchten, wie viel Zeit Sie ungefähr mitbringen und ab wann Sie starten könnten.",
+        "Eine kurze E-Mail an info@kaeltebus-saarbruecken.de genügt. Schreib uns, wobei du unterstützen möchtest, wie viel Zeit du ungefähr mitbringen kannst und ab wann du starten könntest.",
       ),
     },
     {
@@ -54,7 +54,7 @@ export function HelfenDetail({ texts }: { texts?: PageTexts }) {
       body: t(
         texts,
         "schritte2_body",
-        "Wir melden uns mit allen wichtigen Informationen. Wenn es passt, vereinbaren wir einen kurzen Termin vor Ort, bei dem Sie den Kältebus, das Team und die Abläufe kennenlernen können.",
+        "Wir melden uns mit allen wichtigen Informationen. Wenn es passt, vereinbaren wir einen kurzen Termin vor Ort, bei dem du den Kältebus, das Team und die Abläufe kennenlernen kannst.",
       ),
     },
     {
@@ -64,7 +64,7 @@ export function HelfenDetail({ texts }: { texts?: PageTexts }) {
       body: t(
         texts,
         "schritte3_body",
-        "Anschließend stimmen wir gemeinsam ab, wann und wobei Sie unterstützen möchten. Dabei bleibt das Ehrenamt flexibel: Es gibt keinen festen Vertrag und keine langfristige Verpflichtung.",
+        "Anschließend stimmen wir gemeinsam ab, wann und wobei du unterstützen möchtest. Dabei bleibt das Ehrenamt flexibel: Es gibt keinen festen Vertrag und keine langfristige Verpflichtung.",
       ),
     },
   ];

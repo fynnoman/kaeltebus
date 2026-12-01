@@ -14,12 +14,12 @@ import { loadPageTexts, t } from "@/lib/texts";
 export const metadata: Metadata = {
   title: "Spenden",
   description:
-    "So können Sie den Kältebus Saarbrücken e.V. unterstützen: Geldspende auf das Vereinskonto, Sachspende nach Bedarfsliste oder ehrenamtliches Engagement.",
+    "So kannst du den Kältebus Saarbrücken e.V. unterstützen: Geldspende auf das Vereinskonto, Sachspende nach Bedarfsliste oder ehrenamtliches Engagement.",
   alternates: { canonical: "/spenden" },
   openGraph: {
     title: "Spenden · Kältebus Saarbrücken e.V.",
     description:
-      "Geldspende, Sachspende, Zeitspende: So unterstützen Sie den Kältebus am Römerkastell direkt.",
+      "Geldspende, Sachspende, Zeitspende: So unterstützt du den Kältebus am Römerkastell direkt.",
     url: "https://kaeltebus-saarbruecken.de/spenden",
   },
 };
@@ -49,7 +49,7 @@ export default async function Page() {
       />
       <PageHeader
         kicker={t(texts, "header_kicker", "Spenden")}
-        title={t(texts, "header_title", "Ihre Spende zählt.")}
+        title={t(texts, "header_title", "Deine Spende zählt.")}
         lead={t(
           texts,
           "header_lead",

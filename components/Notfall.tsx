@@ -19,7 +19,7 @@ export function Notfall({ texts }: { texts?: PageTexts }) {
             <div className="relative grid gap-5 p-6 sm:gap-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-center md:gap-10 md:p-12">
               <div>
                 <div className="eyebrow">
-                  {t(texts, "notfall_eyebrow", "Wenn Sie jemanden in der Kälte sehen")}
+                  {t(texts, "notfall_eyebrow", "Wenn du jemanden in der Kälte siehst")}
                 </div>
                 <h3 className="h-serif mt-4 text-[24px] font-bold leading-[1.1] tracking-tight text-ink sm:text-[30px] md:text-[38px]">
                   {t(texts, "notfall_title_line1", "Erst ansprechen.")}
@@ -32,7 +32,7 @@ export function Notfall({ texts }: { texts?: PageTexts }) {
                   {t(
                     texts,
                     "notfall_body",
-                    "Vor allem in extrem kalten Nächten. Fragen Sie, ob Hilfe gewünscht ist. Bei Bewusstlosigkeit, Unterkühlung oder wenn eine Person nicht mehr ansprechbar ist, sofort den Rettungsdienst rufen.",
+                    "Vor allem in extrem kalten Nächten. Frag, ob Hilfe gewünscht ist. Bei Bewusstlosigkeit, Unterkühlung oder wenn eine Person nicht mehr ansprechbar ist, sofort den Rettungsdienst rufen.",
                   )}
                 </p>
               </div>
